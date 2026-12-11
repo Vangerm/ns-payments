@@ -9,3 +9,6 @@ __pycache__/
 .DS_Store
 .idea/
 .vscode/
+mutants/
+.cache_mutmut/
+.mutmut-cache

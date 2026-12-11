@@ -10,7 +10,12 @@ fiscal = ["nalogovich>=1.0.13"]
 [tool.ruff]
 line-length = 90
 target-version = "py312"
+extend-exclude = ["mutants"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "ASYNC"]
 ignore = ["B008"]
+
+[tool.mutmut]
+source_paths = ["app"]
+pytest_add_cli_args = ["-q", "--no-header", "-p", "no:cacheprovider"]
